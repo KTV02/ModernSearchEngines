@@ -15,19 +15,8 @@ Run:
 git clone https://github.com/KTV02/ModernSearchEngines.git
 ```
 
-### Remote Database Setup
-To get access to the index stored on our database, follow the steps below:
-
-1. Create a free NordVPN Account [here](https://nordvpn.com) (you don't even need the 30-day free trial, you just need the free account).
-2. [Download](https://nordvpn.com/download/) the app on the device you want to use (For Linux, there is also a CLI version).
-3. Enable Meshnet:
-   ![Enable Meshnet](readme/readme1.png)
-4. Click on External Device > Link External Device:
-   ![Link External Device](readme/readme2.png)
-5. Enter email address: [email address]
-6. Allow the first and last options (sending and receiving):
-7. Send the invitation and notify [email address].
-8. Now you can see the IP address / hostname of the server under the tab "External Devices".
+### Index database
+During the course, the crawled index was stored on a database server that only the project team could reach over a private VPN. That server is not publicly accessible, so the hosted index cannot be queried from this repository.
 
 ## Usage
 To run the web interface of the search engine on localhost proceed as follows:
@@ -85,10 +74,7 @@ ModernSearchEngines
 ├── pipeline.drawio
 ├── readme
 │   ├── file_structure.md
-│   ├── readme1.png
-│   ├── readme2.png
-│   ├── readme3.png
-│   └── readme4.png
+│   └── readme5.png
 ├── retriever
 │   ├── bm25.py
 │   ├── bm25_cache.pkl

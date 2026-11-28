@@ -44,10 +44,7 @@ ModernSearchEngines
 ├── pipeline.drawio
 ├── readme
 │   ├── file_structure.md
-│   ├── readme1.png
-│   ├── readme2.png
-│   ├── readme3.png
-│   └── readme4.png
+│   └── readme5.png
 ├── retriever
 │   ├── bm25.py
 │   ├── bm25_cache.pkl
